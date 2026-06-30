@@ -1,0 +1,2 @@
+C:/Users/Admin/develop/raadso24/android/android/build/.cxx/release/2r5i652p/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/Admin/develop/raadso24/android/android/build/.cxx/release/2r5i652p/armeabi-v7a/CMakeFiles/rebuild_cache.dir

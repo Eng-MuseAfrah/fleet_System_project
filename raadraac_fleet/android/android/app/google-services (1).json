@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "264366956314",
+    "firebase_url": "https://raadraac-fleet-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "raadraac-fleet",
+    "storage_bucket": "raadraac-fleet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264366956314:android:3ae96fb8c939f39f3b16a3",
+        "android_client_info": {
+          "package_name": "com.example.raadraac_fleet"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "264366956314-233i8uvk7knb1ja0nirh4400u6bnkkhv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVCk6phPqJ56-HTK-082PEf_R4pIKRzX8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "264366956314-233i8uvk7knb1ja0nirh4400u6bnkkhv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "264366956314-dsllh33v00t61r4sq5ne2bg3aggka69j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.raadraacFleet"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
